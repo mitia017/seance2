@@ -1,0 +1,107 @@
+.modern-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 3rem;
+  background-color: #111111;
+  border-bottom: 1px solid #222222;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #ffffff;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  gap: 12px;
+}
+
+.logo span {
+  background-size: 100%;
+  -webkit-background-clip: text;
+  -moz-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  -moz-text-fill-color: transparent;
+  display: inline-block;
+}
+
+.red{
+  background-image: linear-gradient(45deg, #ff4d4d, #2ecc71);
+}
+
+.green{
+  background-image: linear-gradient(45deg, #2ecc71, #3498db);
+}
+
+.blue{
+  background-image: linear-gradient(45deg, #3498db, #ff4d4d);
+}
+
+.links {
+  display: flex;
+  gap: 2rem;
+}
+
+.links a {
+  text-decoration: none;
+  color: #888888;
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 0.5rem 0;
+  position: relative;
+  transition: color 0.25s ease;
+}
+
+.links a:hover {
+  color: #ffffff;
+}
+
+
+.links a.active-rouge {
+  color: #ff4d4d;
+  font-weight: 600;
+}
+.links a.active-rouge::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #ff4d4d;
+}
+
+.links a.active-vert {
+  color: #2ecc71;
+  font-weight: 600;
+}
+.links a.active-vert::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #2ecc71;
+}
+
+.links a.active-bleu {
+  color: #3498db;
+  font-weight: 600;
+}
+.links a.active-bleu::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #3498db;
+}
