@@ -1,12 +1,18 @@
 import { Routes } from '@angular/router';
-import { PageRougeComponent } from './pages/page-rouge/page-rouge.component';
-import { PageVertComponent } from './pages/page-vert/page-vert.component';
-import { PageBleuComponent } from './pages/page-bleu/page-bleu.component';
 
 export const routes: Routes = [
   { path: '', redirectTo: 'rouge', pathMatch: 'full' },
 
-  { path: 'rouge', component: PageRougeComponent },
-  { path: 'vert', component: PageVertComponent },
-  { path: 'bleu', component: PageBleuComponent }
+  {
+    path: 'rouge',
+    loadComponent: () => import('./pages/page-rouge/page-rouge.component').then(m => m.PageRougeComponent)
+  },
+  {
+    path: 'vert',
+    loadComponent: () => import('./pages/page-vert/page-vert.component').then(m => m.PageVertComponent)
+  },
+  {
+    path: 'bleu',
+    loadComponent: () => import('./pages/page-bleu/page-bleu.component').then(m => m.PageBleuComponent)
+  }
 ];
